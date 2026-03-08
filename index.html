@@ -1,0 +1,388 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;title&gt;Sandra OS&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">body{</p>
+<p class="p1">margin:0;</p>
+<p class="p1">font-family:'Inter',system-ui;</p>
+<p class="p1">background:#0f172a;</p>
+<p class="p1">color:white;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">header{</p>
+<p class="p1">padding:70px 20px;</p>
+<p class="p1">background:#111827;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">h1{</p>
+<p class="p1">font-family:'Playfair Display',serif;</p>
+<p class="p1">font-style:italic;</p>
+<p class="p1">font-size:52px;</p>
+<p class="p1">color:#facc15;</p>
+<p class="p1">margin-bottom:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.subtitle{</p>
+<p class="p1">color:#9ca3af;</p>
+<p class="p1">font-size:16px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav{</p>
+<p class="p1">margin-top:30px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav button{</p>
+<p class="p1">margin:8px;</p>
+<p class="p1">padding:12px 20px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:10px;</p>
+<p class="p1">background:#6366f1;</p>
+<p class="p1">color:white;</p>
+<p class="p1">font-size:14px;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">transition:0.3s;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav button:hover{</p>
+<p class="p1">background:#818cf8;</p>
+<p class="p1">transform:translateY(-2px);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">section{</p>
+<p class="p1">padding:80px 20px;</p>
+<p class="p1">max-width:800px;</p>
+<p class="p1">margin:auto;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card{</p>
+<p class="p1">background:#111827;</p>
+<p class="p1">padding:40px;</p>
+<p class="p1">border-radius:14px;</p>
+<p class="p1">box-shadow:0 10px 30px rgba(0,0,0,0.4);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">#dna{</p>
+<p class="p1">font-size:60px;</p>
+<p class="p1">letter-spacing:10px;</p>
+<p class="p1">color:#facc15;</p>
+<p class="p1">margin-top:25px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button.cool{</p>
+<p class="p1">margin-top:20px;</p>
+<p class="p1">padding:14px 26px;</p>
+<p class="p1">font-size:16px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:30px;</p>
+<p class="p1">background:linear-gradient(45deg,#6366f1,#8b5cf6);</p>
+<p class="p1">color:white;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">transition:0.3s;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button.cool:hover{</p>
+<p class="p1">transform:scale(1.05);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">#message{</p>
+<p class="p1">margin-top:25px;</p>
+<p class="p1">font-size:20px;</p>
+<p class="p1">line-height:1.6;</p>
+<p class="p1">min-height:60px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.game button{</p>
+<p class="p1">margin:10px;</p>
+<p class="p1">padding:12px 20px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:8px;</p>
+<p class="p1">background:#6366f1;</p>
+<p class="p1">color:white;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">#gameResult{</p>
+<p class="p1">margin-top:20px;</p>
+<p class="p1">font-size:18px;</p>
+<p class="p1">color:#e5e7eb;</p>
+<p class="p1">min-height:40px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.secretButton{</p>
+<p class="p1">padding:14px 26px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">border-radius:30px;</p>
+<p class="p1">background:linear-gradient(45deg,#facc15,#f59e0b);</p>
+<p class="p1">color:black;</p>
+<p class="p1">font-weight:600;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">transition:0.3s;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.secretButton:hover{</p>
+<p class="p1">transform:scale(1.05);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.poetry{</p>
+<p class="p1">font-style:italic;</p>
+<p class="p1">font-size:24px;</p>
+<p class="p1">line-height:1.6;</p>
+<p class="p1">margin-top:20px;</p>
+<p class="p1">color:#facc15;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.sunflower{</p>
+<p class="p1">font-size:70px;</p>
+<p class="p1">margin-top:20px;</p>
+<p class="p1">animation:bloom 1.2s ease;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@keyframes bloom{</p>
+<p class="p1">0%{transform:scale(0)}</p>
+<p class="p1">100%{transform:scale(1)}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.subtle-flower{</p>
+<p class="p1">position:fixed;</p>
+<p class="p1">bottom:20px;</p>
+<p class="p1">right:20px;</p>
+<p class="p1">font-size:30px;</p>
+<p class="p1">opacity:0.35;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h1&gt;Sandra&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="subtitle"&gt;</p>
+<p class="p1">An Extremely Unnecessary Web Experiment</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="dna"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="scrollToSection('messageSection')"&gt;Message&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="scrollToSection('gameSection')"&gt;Simulator&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="scrollToSection('dramaSection')"&gt;Kunal's Filmy Drama&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="scrollToSection('secretSection')"&gt;Sunflower Mode&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="messageSection"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;Message&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="cool" onclick="startMessage()"&gt;</p>
+<p class="p1">Initialize Message</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="message"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="gameSection"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card game"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;Sandra Decision Simulator&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;Sandra wakes up on Women's Day. What does she do?&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="choice1()"&gt;Go to work anyway&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="choice2()"&gt;Ignore Kunal's message&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="choice3()"&gt;Take a tiny break&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="gameResult"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="dramaSection"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;Kunal's Filmy Drama Button&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;Press carefully. Side effects may include excessive melodrama.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="cool" onclick="drama()"&gt;</p>
+<p class="p1">Activate Drama</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="dramaText"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="secretSection"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;Sunflower Protocol&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;A small hidden feature for curious scientists.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="secretButton" onclick="sunflowerMode()"&gt;</p>
+<p class="p1">Activate</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="flowerArea"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;audio id="song"&gt;</p>
+<p class="p1">&lt;source src="yellow.mp3" type="audio/mpeg"&gt;</p>
+<p class="p1">&lt;/audio&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="subtle-flower"&gt;🌻&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">function scrollToSection(id){</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById(id).scrollIntoView({</p>
+<p class="p1">behavior:"smooth"</p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">let name="SANDRA";</p>
+<p class="p1">let dnaDiv=document.getElementById("dna");</p>
+<p class="p1">let i=0;</p>
+<p class="p2"><br></p>
+<p class="p1">function dnaAnimation(){</p>
+<p class="p2"><br></p>
+<p class="p1">if(i&lt;name.length){</p>
+<p class="p2"><br></p>
+<p class="p1">dnaDiv.innerHTML+=name[i];</p>
+<p class="p1">i++;</p>
+<p class="p2"><br></p>
+<p class="p1">setTimeout(dnaAnimation,300);</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">dnaAnimation();</p>
+<p class="p2"><br></p>
+<p class="p1">function typeWriter(text){</p>
+<p class="p2"><br></p>
+<p class="p1">let i=0;</p>
+<p class="p1">document.getElementById("message").innerHTML="";</p>
+<p class="p2"><br></p>
+<p class="p1">function type(){</p>
+<p class="p2"><br></p>
+<p class="p1">if(i&lt;text.length){</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("message").innerHTML+=text.charAt(i);</p>
+<p class="p1">i++;</p>
+<p class="p1">setTimeout(type,40);</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">type();</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function startMessage(){</p>
+<p class="p2"><br></p>
+<p class="p1">typeWriter(</p>
+<p class="p1">"Happy Women's Day Sandra 🌻\n\n"+</p>
+<p class="p1">"I heard you're working today… which feels mildly illegal on a day meant to celebrate you.\n\n"+</p>
+<p class="p1">"So this tiny page is your officially sanctioned 2-minute break from saving the world."</p>
+<p class="p1">);</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function choice1(){</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("gameResult").innerHTML=</p>
+<p class="p1">"Of course. Responsible Sandra detected. Work ethic level: dangerously high.";</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function choice2(){</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("gameResult").innerHTML=</p>
+<p class="p1">"A bold strategy. Kunal's dramatic heart may take emotional damage.";</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function choice3(){</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("gameResult").innerHTML=</p>
+<p class="p1">"Excellent decision. Productivity may decrease but happiness increases.";</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function drama(){</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("dramaText").innerHTML=</p>
+<p class="p1">"&lt;p style='margin-top:20px'&gt;Somewhere in the city...&lt;br&gt;&lt;br&gt;Kunal dramatically looks at the sky and whispers:&lt;br&gt;&lt;br&gt;&lt;em&gt;'Sandra... please click the sunflower button.'&lt;/em&gt;&lt;/p&gt;";</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function sunflowerMode(){</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("song").play();</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("flowerArea").innerHTML=</p>
+<p class="p1">'&lt;div class="sunflower"&gt;🌻&lt;/div&gt;' +</p>
+<p class="p1">'&lt;div class="poetry"&gt;Sometimes she inspires poetry.&lt;br&gt;Often she defies poetry.&lt;br&gt;Always she is poetry.&lt;/div&gt;';</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
